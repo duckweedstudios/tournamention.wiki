@@ -8,8 +8,9 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
   `* MAY be the default Tournament, which is automatically created when a Challenge is created while there is no Tournament. It has an Active Status with Shown Visibility.` <-- _We should probably just require creating a Tournament first._
   * MUST have a _Tournament Status_: whether the Tournament is accepting submissions or not and why. _Tournament Status_:
     * MUST be either Active or Inactive.
-    * MAY have a custom description, e.g. "The event is over" or "On a temporary pause"
+    * MAY have a custom description, e.g. "The event is over" or "On a temporary pause" or "Coming soon!"
   * MUST have a **Visibility**: whether the Tournament (including all Challenges in the Tournament) are shown to Contestants.
+  * MAY have a _Duration_: simply a description of when the Tournament is occurring. _Duration_ MUST NOT impose any functionality.
 * **Challenge**: an objective for Participants to complete as part of a Tournament. It:
   * MUST have a **Tournament**.
   * MUST have a _Game_: The game (or other medium, e.g. "IRL") the challenge is for, e.g. "Dark Souls 3".
@@ -52,3 +53,6 @@ Admin:
 * An Admin MUST be able to configure the server's settings
 * An Admin MUST be able to configure Judges
 * An Admin MAY be a Judge. By default, the server creator is the only Judge.
+
+## TODO
+* How can we allow other types of Challenges besides simple completed/not completed, like in the case of "Get the highest score" or "Extra bounty for the first one to complete this"?
