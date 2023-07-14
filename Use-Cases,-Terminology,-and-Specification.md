@@ -1,7 +1,7 @@
 # Use Cases, Terminology, and Specification
 (draft)
 
-The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC 2119](http://www.ietf.org/rfc/rfc2119.txt").
+The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in [RFC 2119](http://www.ietf.org/rfc/rfc2119.txt).
 
 ## Terminology
 * **Tournament**: a set of Challenges. For example, Jake's "Summer Sale Fest 2023" is one Tournament, as opposed to a "Winter Sale Fest 2023" Tournament. It:
