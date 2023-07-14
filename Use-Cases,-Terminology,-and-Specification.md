@@ -5,7 +5,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 ## Terminology
 * **Tournament**: a set of Challenges. For example, Jake's "Summer Sale Fest 2023" is one Tournament, as opposed to a "Winter Sale Fest 2023" Tournament. It:
-  `* MAY be the default Tournament, which is automatically created when a Challenge is created while there is no Tournament. It has an Active Status with Shown Visibility.` <-- _We should probably just require creating a Tournament first._
+  * MAY be the default Tournament, which is automatically created when a Challenge is created while there is no Tournament. It has an Active Status with Shown Visibility. <-- ***We should probably just require creating a Tournament first.***
   * MUST have a _Tournament Status_: whether the Tournament is accepting submissions or not and why. _Tournament Status_:
     * MUST be either Active or Inactive.
     * MAY have a custom description, e.g. "The event is over" or "On a temporary pause" or "Coming soon!"
