@@ -1,11 +1,11 @@
 # MongoDB Database Schema
-_All required fields are marked with _!_. Note that "required" does not imply it must have a meaningful value, only that the field must exist with SOME value, such that e.g. reading on that field produces a value rather than an error. This means whether a field is required is separate from whether the frontend application will consider it required. Optional fields, if they exist, will be marked with _?_._
+_All required fields are marked with _!_, and optional fields are marked with _?_. Note that all fields are "required", including those marked optional, meaning all properties listed should be present. Optional fields are for the limited purpose of allowing a value of null.
 
-### Challenge: Model within Tournament
+### Challenge: Collection
 * name!: string
   * unique within containing Tournament document
 * description!: string
-* difficulty!: Ref<Difficulty>
+* difficulty?: Ref<Difficulty> or null
 * game!: string
 * visibility!: boolean
 
@@ -14,7 +14,7 @@ _All required fields are marked with _!_. Note that "required" does not imply it
 * guildID!: string
   * compound unique index on (userID, guildID) means a member has one profile per guild
 
-### Difficulty: Model within Tournament
+### Difficulty: Collection
 * emoji!: string
   * unique within containing Tournament document
 * pointValue!: number
@@ -33,7 +33,7 @@ _All required fields are marked with _!_. Note that "required" does not imply it
   * compound unique index on (userID, guildID) means a member has one Judge profile per server
 * isActiveJudge!: boolean
 
-### ReviewNote: Model within Submission
+### ReviewNote: Collection
 * judgeID!: Ref<Judge>
 * note!: string
 * status!: SubmissionStatus == enum { Pending, Accepted, Rejected }
@@ -44,7 +44,7 @@ _All required fields are marked with _!_. Note that "required" does not imply it
 * contestantID!: Ref<Contestant>
   * indexed on
 * proof!: string
-* reviewNotes!: ReviewNote[]
+* reviewNotes!: Ref<ReviewNote>[]
 * status<virtual>(): SubmissionStatus
 
 ### Tournament: Collection
@@ -58,5 +58,5 @@ _All required fields are marked with _!_. Note that "required" does not imply it
 * statusDescription!: string
 * visibility!: boolean
 * duration!: string
-* challenges!: Challenge[]
-* difficulties!: Difficulty[]
+* challenges!: Ref<Challenge>[]
+* difficulties!: Ref<Difficulty>[]
