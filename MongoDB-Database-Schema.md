@@ -5,7 +5,7 @@ _All required fields are marked with_ !_, and optional fields are marked with_ ?
 * name!: string
   * unique within containing Tournament document
 * description!: string
-* difficulty?: Ref<Difficulty> or null
+* difficulty?: Ref\<Difficulty> or null
 * game!: string
 * visibility!: boolean
 
@@ -34,17 +34,17 @@ _All required fields are marked with_ !_, and optional fields are marked with_ ?
 * isActiveJudge!: boolean
 
 ### ReviewNote: Collection
-* judgeID!: Ref<Judge>
+* judgeID!: Ref\<Judge>
 * note!: string
 * status!: SubmissionStatus == enum { Pending, Accepted, Rejected }
 
 ### Submission: Collection
-* challengeID!: Ref<Challenge>
+* challengeID!: Ref\<Challenge>
   * indexed on
-* contestantID!: Ref<Contestant>
+* contestantID!: Ref\<Contestant>
   * indexed on
 * proof!: string
-* reviewNotes!: Ref<ReviewNote>[]
+* reviewNotes!: Ref\<ReviewNote>[]
 * status<virtual>(): SubmissionStatus
 
 ### Tournament: Collection
@@ -58,5 +58,5 @@ _All required fields are marked with_ !_, and optional fields are marked with_ ?
 * statusDescription!: string
 * visibility!: boolean
 * duration!: string
-* challenges!: Ref<Challenge>[]
-* difficulties!: Ref<Difficulty>[]
+* challenges!: Ref\<Challenge>[]
+* difficulties!: Ref\<Difficulty>[]
