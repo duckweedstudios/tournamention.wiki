@@ -1,5 +1,5 @@
 # MongoDB Database Schema
-_All required fields are marked with _!_, and optional fields are marked with _?_. Note that all fields are "required", including those marked optional, meaning all properties listed should be present. Optional fields are for the limited purpose of allowing a value of null.
+_All required fields are marked with_ !_, and optional fields are marked with_ ?_. Note that all fields are "required", including those marked optional, meaning all properties listed should be present. Optional fields are for the limited purpose of allowing a value of null._
 
 ### Challenge: Collection
 * name!: string
