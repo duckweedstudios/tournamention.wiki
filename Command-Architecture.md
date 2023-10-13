@@ -4,7 +4,7 @@ This was the problem I (and everyone in this developer community) faced when dev
 
 # The Architecture
 ## A Demonstrative Example
-The following is adapted from #46, which I would recommend looking at if not for the fact that all the relevant bits are already in this section below. I also added emoji "summaries" to possibly help you keep your focus.
+*The following is adapted from [PR #46](https://github.com/duckweedstudios/tournamention/pull/46), which I might recommend looking at if not for the fact that all the relevant bits are already in this section below. I also added emoji "summaries" to possibly help you keep your focus.*
 
 🤔💭 I've envisioned a quite ideal form of a SOLID Discord slash command architecture for the representative "foo" feature as follows, just one of many kinds of frontends for shared core features of the bot:
 ```typescript
@@ -139,6 +139,7 @@ const foo = async (/* ... args ... */): FooOutcome => {
 And that's the architecture template of a slash command written to adhere closely to SOLID principles. Of course, it's not truly final -- there'd be a lot of repeated code if I had these as totally separate functions for features "foo", "bar", "baz", and so on. With a bit more abstraction, the end result would be a minimal-code DX for defining a slash command's frontend with a declarative, fill-in-the-blanks syntax (someone should make a library out of this!). In concept, though, this is sufficient for any slash command use case and ensures any one change to the architecture, should it occur, only needs to happen in one place in the codebase, whereas changes to one command also happen in only one place for that command.
 
 ## Architecture Diagram
+It's a PNG, so I'd recommend opening in a new tab and zooming in on the image to help with the small text. Or you can just squint.
 <img width="3461" alt="Tournamention Command Architecture" src="https://github.com/duckweedstudios/tournamention/assets/57969507/e4204794-de60-436a-94ce-b6f47c340aec">
 
 ## The Object-Oriented Adaptation
